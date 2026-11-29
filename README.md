@@ -4,10 +4,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=cat&color=cyan&theme=dark&format=png" alt="Camorp" width="100%"/>
-</p>
-
 <div align="center">
   <h1>Yo, Gw Bramantara! 👋</h1>
   <p><b>Full-Stack Developer • AI Enthusiast • Problem Solver</b></p>
@@ -15,12 +11,6 @@
   <a href="https://ibramantara.pages.dev"><img src="https://img.shields.io/badge/Dev-Site-1E90FF?style=for-the-badge" alt="Dev"/></a>
   <a href="https://camorp.vercel.app"><img src="https://img.shields.io/badge/Pet-Camorp-FF6B35?style=for-the-badge" alt="Camorp"/></a>
 </div>
-
----
-
-<p align="center">
-  <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=dragon&color=green&theme=dark&format=png" alt="Camorp" width="100%"/>
-</p>
 
 <div align="center">
   <h2>🧠 About Me</h2>
@@ -36,10 +26,6 @@
 
 ---
 
-<p align="center">
-  <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=ghost&color=pink&theme=dark&format=png" alt="Camorp" width="100%"/>
-</p>
-
 <div align="center">
   <h2>🛠️ Tech Stack</h2>
 </div>
@@ -52,10 +38,6 @@ Node.js     █████████████████    85%
 </pre>
 
 ---
-
-<p align="center">
-  <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=robot&color=yellow&theme=dark&format=png" alt="Camorp" width="100%"/>
-</p>
 
 <div align="center">
   <h2>🚀 Projects</h2>
@@ -78,10 +60,6 @@ Node.js     █████████████████    85%
 
 ---
 
-<p align="center">
-  <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=fox&color=red&theme=dark&format=png" alt="Camorp" width="100%"/>
-</p>
-
 <div align="center">
   <h2>📊 GitHub Stats</h2>
   <img src="https://github-readme-stats.vercel.app/api?username=damezjustin-debug&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=FF6B35&icon_color=1E90FF&text_color=C9D1D9" alt="Stats" height="170"/>
@@ -89,10 +67,6 @@ Node.js     █████████████████    85%
 </div>
 
 ---
-
-<p align="center">
-  <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=slime&color=purple&theme=dark&format=png" alt="Camorp" width="100%"/>
-</p>
 
 <div align="center">
   <h2>📫 Connect</h2>
@@ -105,10 +79,6 @@ Node.js     █████████████████    85%
 </div>
 
 ---
-
-<p align="center">
-  <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=dog&color=orange&theme=dark&format=png" alt="Camorp" width="100%"/>
-</p>
 
 <div align="center">
   <b>© 2026 IBStudio. All Rights Reserved.</b>
