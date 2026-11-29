@@ -18,6 +18,7 @@
 
 <pre align="center">
 + Nama    : I Komang Bramantara Widi Putra
+  
 + Panggil : Nyoman
 + Lokasi  : Indonesia 🇮🇩
 + Stack   : HTML • CSS • JS • Node.js
