@@ -16,12 +16,12 @@
   <h2>🧠 About Me</h2>
 </div>
 
-<pre align="center" style="text-align: left;">
-+ Nama    : I Komang Bramantara Widi Putra
-+ Panggil : Nyoman
-+ Lokasi  : Indonesia 🇮🇩
-+ Stack   : HTML • CSS • JS • Node.js
-+ Fokus   : Logical Thinking • AI Prompt
+<pre align="right">
++ Name    : I Komang Bramantara Widi Putra
++ Callme  : Nyoman
++ Country : Indonesia 🇮🇩
++ Stack   : HTML | CSS | JS | Node.js
++ Focus   : Logical Thinking • AI Prompt
 </pre>
 
 ---
