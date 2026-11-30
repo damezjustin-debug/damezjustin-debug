@@ -16,7 +16,7 @@
   <h2>🧠 About Me</h2>
 </div>
 
-<pre align="right">
+<pre align="left" style="font-family: bold;">
 + Name    : I Komang Bramantara Widi Putra
 + Callme  : Nyoman
 + Country : Indonesia 🇮🇩
