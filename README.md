@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://camorp.vercel.app/">
-    <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=panda&theme=transparent" alt="Camorp" width="100%"/>
+    <img src="https://camorp.vercel.app/camo?user=damezjustin-debug&pet=panda&theme=dark" alt="Camorp" width="90%"/>
   </a>
 </p>
 
